@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard de datos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="bg-blur"></div>
+
+  <main class="app">
+    <header class="header">
+      <h1>Dashboard de datos</h1>
+      <p>Dashboard interactivo con datos de ventas.</p>
+    </header>
+
+    <section class="stats-grid">
+      <div class="stat">
+        <span class="label">Ventas totales</span>
+        <strong id="total-sales">Cargando...</strong>
+      </div>
+      <div class="stat">
+        <span class="label">Pedidos</span>
+        <strong id="total-orders">Cargando...</strong>
+      </div>
+      <div class="stat">
+        <span class="label">Producto más vendido</span>
+        <strong id="top-product">Cargando...</strong>
+      </div>
+    </section>
+
+    <section class="chart-section">
+      <h2>Ventas por mes</h2>
+      <canvas id="monthly-chart" height="100"></canvas>
+    </section>
+
+    <section class="chart-section">
+      <h2>Top productos</h2>
+      <canvas id="products-chart" height="100"></canvas>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Proyecto de data science + web.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
